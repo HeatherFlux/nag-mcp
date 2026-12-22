@@ -4,7 +4,12 @@ A thin [Model Context Protocol](https://modelcontextprotocol.io) server over [na
 is nagging about and report proof. **Optional:** nothing else in the NAG stack depends on this folder; delete it and the other
 four parts are unaffected.
 
-> **License: to be decided by the owner.** No license has been chosen yet.
+## License
+
+- **Code** (source, firmware, scripts, config) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **Documentation and design files** (READMEs, ARCHITECTURE.md, SUMMARY.md, DECISIONS.md, diagrams, hardware/3D-printable designs) are licensed under [CC BY-NC-SA 4.0](LICENSE-docs).
+
+You may use, study, remix and share this for non-commercial purposes. Commercial use is not permitted: you may not sell it or build a commercial product from it. To ask about anything else, contact the repository owner.
 
 Tools: `list_devices`, `list_items`, `list_schedules`, `list_open_nags`, `report_proof`.
 

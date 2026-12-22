@@ -1,6 +1,7 @@
 {
   "name": "nag-mcp",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Thin MCP server over nag-sdk: list devices/schedules, see open nag sessions, report proof.",
   "type": "module",
   "bin": {
